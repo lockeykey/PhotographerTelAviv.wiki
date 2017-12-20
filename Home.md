@@ -1,0 +1,1 @@
+This is my first attempt to make completely working and usefull site. Interested in Vue framework, I plan to make it like a single page application. Needed functionality (galleries for photostories, portfolio genres, form validation) will be added shortly:)
